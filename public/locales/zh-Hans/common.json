@@ -67,9 +67,9 @@
         "empty_data": "子系统状态未知"
     },
     "unifi_drive": {
-        "healthy": "Healthy",
-        "degraded": "Degraded",
-        "no_data": "No storage data available"
+        "healthy": "正常",
+        "degraded": "已降级",
+        "no_data": "无可用存储数据"
     },
     "docker": {
         "rx": "接收",
@@ -227,7 +227,7 @@
     "transmission": {
         "download": "下载",
         "upload": "",
-        "leech": "Leech",
+        "leech": "下载中",
         "seed": "做种"
     },
     "qbittorrent": {
@@ -257,7 +257,7 @@
     "downloadstation": {
         "download": "Download",
         "upload": "上传速率",
-        "leech": "",
+        "leech": "下载中",
         "seed": "做种"
     },
     "sonarr": {
@@ -321,9 +321,9 @@
         "latency": "延迟"
     },
     "speedtest": {
-        "upload": "Upload",
-        "download": "Download",
-        "ping": "Ping"
+        "upload": "上传",
+        "download": "下载",
+        "ping": "延迟"
     },
     "portainer": {
         "running": "运行中",
@@ -447,9 +447,9 @@
     "minecraft": {
         "players": "玩家",
         "version": "版本",
-        "status": "Status",
-        "up": "Online",
-        "down": "Offline"
+        "status": "状态",
+        "up": "在线",
+        "down": "离线"
     },
     "miniflux": {
         "read": "已读",
@@ -566,12 +566,12 @@
         "ok": "Ok"
     },
     "healthchecks": {
-        "new": "新建立",
-        "up": "Up",
+        "new": "新增",
+        "up": "在线",
         "grace": "延缓中",
-        "down": "Down",
-        "paused": "暂停",
-        "status": "Status",
+        "down": "离线",
+        "paused": "已暂停",
+        "status": "状态",
         "last_ping": "上次检查",
         "never": "尚未检查"
     },
@@ -669,7 +669,7 @@
         "limit": "Limit"
     },
     "opnsense": {
-        "cpu": "CPU Load",
+        "cpu": "CPU 负载",
         "memory": "内存",
         "wanUpload": "WAN上传",
         "wanDownload": "WAN下载"
@@ -715,7 +715,7 @@
     "uptimekuma": {
         "up": "在线网站",
         "down": "离线网站",
-        "uptime": "Uptime",
+        "uptime": "在线率",
         "incident": "严重事件",
         "m": "m"
     },
@@ -731,9 +731,9 @@
         "books": "Books"
     },
     "diskstation": {
-        "days": "Days",
-        "uptime": "Uptime",
-        "volumeAvailable": "Available"
+        "days": "天",
+        "uptime": "运行时间",
+        "volumeAvailable": "可用存储"
     },
     "dispatcharr": {
         "channels": "Channels",
@@ -897,18 +897,18 @@
         "bytesRx": "Received"
     },
     "uptimerobot": {
-        "status": "Status",
-        "uptime": "Uptime",
-        "lastDown": "Last Downtime",
-        "downDuration": "Downtime Duration",
-        "sitesUp": "Sites Up",
-        "sitesDown": "Sites Down",
-        "paused": "Paused",
-        "notyetchecked": "Not Yet Checked",
-        "up": "Up",
-        "seemsdown": "Seems Down",
-        "down": "Down",
-        "unknown": "Unknown"
+        "status": "状态",
+        "uptime": "运行时间",
+        "lastDown": "上次离线时间",
+        "downDuration": "离线时长",
+        "sitesUp": "在线网站",
+        "sitesDown": "离线网站",
+        "paused": "已暂停",
+        "notyetchecked": "尚未检查",
+        "up": "在线",
+        "seemsdown": "似乎离线",
+        "down": "离线",
+        "unknown": "未知"
     },
     "calendar": {
         "inCinemas": "In cinemas",
